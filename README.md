@@ -20,7 +20,7 @@
 ## 🧑‍💻 About Me
 
 ```python
-class MirzabekBekmurodov:
+class Mirzabek:
     name       = "Mirzabek"
     role       = "Backend Developer → Senior (in progress)"
     location   = "Uzbekistan 🇺🇿"
